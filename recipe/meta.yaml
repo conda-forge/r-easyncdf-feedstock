@@ -3,7 +3,7 @@
 
 package:
   name: r-easyncdf
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 77a0a35588b12f86bfc12eef80b5f66111b6b8bfa9457b84719380d1dd57d4b4
 
 build:
-  number: 1
+  number: 2
   noarch: generic
   rpaths:
     - lib/R/lib/
